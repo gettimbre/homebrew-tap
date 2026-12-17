@@ -5,19 +5,19 @@ class Timbre < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/gettimbre/timbre/releases/download/v0.1.4/timbre-v0.1.4-aarch64-apple-darwin.tar.gz"
-      sha256 "7caa01c5a6c0183f938e1b91b8f45139f67ff76729952262b7e3389b12f4e6ce"
+      url "https://github.com/gettimbre/timbre/releases/download/v0.1.5/timbre-v0.1.5-aarch64-apple-darwin.tar.gz"
+      sha256 "df33dc57cf9ab88c54af024b443a9d72274aa0739b3de8bd23c349aca96eb7d8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gettimbre/timbre/releases/download/v0.1.4/timbre-v0.1.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6850c371efc93001d0e664fc6d298db3e64663e3812d57c953b9380a3d82733b"
+      url "https://github.com/gettimbre/timbre/releases/download/v0.1.5/timbre-v0.1.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "68b8e707e146ecabe924cb274116568eddafb048bb3acc46680e0f4df93a88b5"
     end
     on_intel do
-      url "https://github.com/gettimbre/timbre/releases/download/v0.1.4/timbre-v0.1.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "537d2f71c1043309d55dcda4798ad33a144f122ca1192b0fa6df141a80f1399a"
+      url "https://github.com/gettimbre/timbre/releases/download/v0.1.5/timbre-v0.1.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cb6b66e9bfb54b5544abf96f9d86eb087be6ba80949f9524ad239005c7b94428"
     end
   end
 
