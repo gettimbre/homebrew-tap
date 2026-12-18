@@ -1,6 +1,6 @@
 cask "timbre-desktop" do
-  version "0.1.7"
-  sha256 "aa9c11d260060683f2363a82c3d3d97f63b9043ba2e7ce4af7687a2159e41d13"
+  version "0.1.8"
+  sha256 "3cad2e420dbc2dc6f2abb768ea3d83f5d7c317cb4b3e00219d02a70730e4fe2f"
 
   url "https://github.com/gettimbre/timbre-client/releases/download/v#{version}/timbre-desktop-v#{version}-aarch64-apple-darwin.tar.gz"
   name "Timbre Desktop"
